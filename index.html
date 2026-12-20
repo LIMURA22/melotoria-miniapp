@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Melotoria · Пластинки</title>
+  <link rel="icon" href="img/logo-shape.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+  <script src="config.js"></script>
+  <script src="https://unpkg.com/@vkontakte/vk-bridge@2/dist/browser.min.js" defer></script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <button class="bar__home" type="button" aria-label="На главный экран">
+      <span class="bar__logo" aria-hidden="true"></span>
+      <span class="bar__title">Пластинки</span>
+    </button>
+    <button class="bar__shelf" type="button" data-go="shelf" aria-label="Моя подборка">
+      Подборка <span class="bar__count" data-shelf-count>0</span>
+    </button>
+  </header>
+  <main id="app" class="app" aria-live="polite"></main>
+</body>
+</html>
