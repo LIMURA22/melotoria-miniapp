@@ -52,7 +52,7 @@ export function renderBrowse(root, { state, go }) {
     const item = queue.shift();
     if (!item) {
       controls.hidden = true;
-      stage.replaceChildren(note({ title: "Полка закончилась", text: "Ты перебрала всё на этой полке.",
+      stage.replaceChildren(note({ title: "Полка закончилась", text: "Ты перебрал всё на этой полке.",
         actions: [button({ label: "Моя подборка", onClick: () => go("shelf") }),
           button({ label: "Другая полка", variant: "ghost", onClick: () => go("setup") })] }));
       return;
